@@ -1,0 +1,18 @@
+[project]
+name = "localrag"
+version = "0.1.0"
+description = "A lightweight, local-first Retrieval-Augmented Generation (RAG) system built with Python."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

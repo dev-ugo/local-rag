@@ -39,7 +39,7 @@ The main objective is to understand and implement the fundamental components of 
 
 ## 5. Development Roadmap
 
-- [ ] Project initialization
+- [x] Project initialization
 - [ ] Document loading
 - [ ] Text chunking
 - [ ] Embedding generation
