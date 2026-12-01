@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 444" width="100%" role="img" aria-label="LocalRAG Architecture Diagram">
+  <defs>
+    <!-- Canvas & Surface Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <linearGradient id="nodeBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#152033"/>
+    </linearGradient>
+
+    <linearGradient id="nodeEmerald" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#062e26" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="nodeViolet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#221b38"/>
+      <stop offset="100%" stop-color="#171429"/>
+    </linearGradient>
+
+    <linearGradient id="nodeAnswer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.35"/>
+    </pattern>
+
+    <!-- Soft Shadow -->
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <style>
+    .title { font: 700 18px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f8fafc; }
+    .meta { font: 500 12px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #94a3b8; }
+    .badge { font: 700 10px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: 0.9px; }
+    .node-title { font: 600 13px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #f1f5f9; text-anchor: middle; }
+    .node-sub { font: 400 11px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #94a3b8; text-anchor: middle; }
+    .node-sub-emerald { font: 500 11px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #6ee7b7; text-anchor: middle; }
+    .node-sub-sky { font: 500 11px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #7dd3fc; text-anchor: middle; }
+    .link-label { font: 500 11px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #6ee7b7; text-anchor: middle; }
+  </style>
+
+  <!-- Main Canvas -->
+  <rect x="0" y="0" width="1040" height="444" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1040" height="444" rx="16" fill="url(#dotGrid)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="442.5" rx="15.5" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="38" cy="36" r="5" fill="#38bdf8"/>
+  <text x="52" y="42" class="title">LocalRAG Architecture</text>
+  <text x="1012" y="41" class="meta" text-anchor="end">Local-first  ·  Python  ·  Ollama  ·  NumPy  ·  JSON</text>
+
+  <!-- ========================================================= -->
+  <!-- TOP LANE: INDEXING PIPELINE                               -->
+  <!-- ========================================================= -->
+  <rect x="28" y="64" width="984" height="142" rx="14" fill="#0f172a" fill-opacity="0.75" stroke="#1e3a5f" stroke-width="1.2"/>
+
+  <!-- Lane Pill -->
+  <rect x="44" y="78" width="150" height="22" rx="11" fill="#0ea5e9" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="119" y="92.5" class="badge" fill="#38bdf8" text-anchor="middle">INDEXING PIPELINE</text>
+
+  <!-- Indexing Arrows -->
+  <line x1="242" y1="150" x2="290" y2="150" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="492" y1="150" x2="540" y2="150" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="742" y1="150" x2="790" y2="150" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Node 1: Documents -->
+  <g filter="url(#shadow)">
+    <rect x="48" y="116" width="194" height="68" rx="10" fill="url(#nodeBlue)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="145" y="145" class="node-title">Documents</text>
+    <text x="145" y="165" class="node-sub">Local Markdown (.md)</text>
+  </g>
+
+  <!-- Node 2: Chunking -->
+  <g filter="url(#shadow)">
+    <rect x="298" y="116" width="194" height="68" rx="10" fill="url(#nodeBlue)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="395" y="145" class="node-title">Chunking</text>
+    <text x="395" y="165" class="node-sub">Split into text chunks</text>
+  </g>
+
+  <!-- Node 3: Embeddings -->
+  <g filter="url(#shadow)">
+    <rect x="548" y="116" width="194" height="68" rx="10" fill="url(#nodeBlue)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="645" y="145" class="node-title">Embeddings</text>
+    <text x="645" y="165" class="node-sub">Ollama embedding model</text>
+  </g>
+
+  <!-- Node 4: Vector Storage (Shared Store) -->
+  <g filter="url(#shadow)">
+    <rect x="798" y="116" width="194" height="68" rx="10" fill="url(#nodeEmerald)" stroke="#34d399" stroke-width="1.5"/>
+    <text x="895" y="145" class="node-title">Vector Storage</text>
+    <text x="895" y="165" class="node-sub-emerald">Local JSON + Metadata</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM LANE: RETRIEVAL & GENERATION PIPELINE              -->
+  <!-- ========================================================= -->
+  <rect x="28" y="250" width="984" height="166" rx="14" fill="#0f172a" fill-opacity="0.75" stroke="#3b2f63" stroke-width="1.2"/>
+
+  <!-- Lane Pill -->
+  <rect x="44" y="264" width="244" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.15" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="166" y="278.5" class="badge" fill="#a78bfa" text-anchor="middle">RETRIEVAL &amp; GENERATION PIPELINE</text>
+
+  <!-- Cross-Lane Connector: Vector Storage -> Similarity Search -->
+  <path d="M 895 184 L 895 218 Q 895 228 885 228 L 449 228 Q 439 228 439 238 L 439 299"
+        fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrowEmerald)"/>
+  <rect x="572" y="216" width="190" height="24" rx="12" fill="#0b1120" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="667" y="232" class="link-label">Load vectors &amp; metadata</text>
+
+  <!-- Retrieval Arrows -->
+  <line x1="182" y1="344" x2="203" y2="344" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="344" y1="344" x2="365" y2="344" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="506" y1="344" x2="527" y2="344" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="668" y1="344" x2="689" y2="344" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+  <line x1="830" y1="344" x2="851" y2="344" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Node 1: Question -->
+  <g filter="url(#shadow)">
+    <rect x="48" y="308" width="134" height="72" rx="10" fill="url(#nodeViolet)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="115" y="339" class="node-title">Question</text>
+    <text x="115" y="359" class="node-sub">User query</text>
+  </g>
+
+  <!-- Node 2: Embedding -->
+  <g filter="url(#shadow)">
+    <rect x="210" y="308" width="134" height="72" rx="10" fill="url(#nodeViolet)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="277" y="339" class="node-title">Embedding</text>
+    <text x="277" y="359" class="node-sub">Ollama</text>
+  </g>
+
+  <!-- Node 3: Similarity Search -->
+  <g filter="url(#shadow)">
+    <rect x="372" y="308" width="134" height="72" rx="10" fill="url(#nodeViolet)" stroke="#34d399" stroke-opacity="0.85" stroke-width="1.4"/>
+    <text x="439" y="339" class="node-title">Similarity Search</text>
+    <text x="439" y="359" class="node-sub">Cosine · NumPy</text>
+  </g>
+
+  <!-- Node 4: Context Retrieval -->
+  <g filter="url(#shadow)">
+    <rect x="534" y="308" width="134" height="72" rx="10" fill="url(#nodeViolet)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="601" y="339" class="node-title">Context Retrieval</text>
+    <text x="601" y="359" class="node-sub">Top-K chunks</text>
+  </g>
+
+  <!-- Node 5: LLM -->
+  <g filter="url(#shadow)">
+    <rect x="696" y="308" width="134" height="72" rx="10" fill="url(#nodeViolet)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="763" y="339" class="node-title">Local LLM</text>
+    <text x="763" y="359" class="node-sub">Ollama</text>
+  </g>
+
+  <!-- Node 6: Answer -->
+  <g filter="url(#shadow)">
+    <rect x="858" y="308" width="134" height="72" rx="10" fill="url(#nodeAnswer)" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="925" y="339" class="node-title">Answer</text>
+    <text x="925" y="359" class="node-sub-sky">Grounded + Sources</text>
+  </g>
+</svg>
