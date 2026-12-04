@@ -27,6 +27,16 @@ Run the application entry point:
 uv run python main.py
 ```
 
+To read one known Markdown file, for example a local `documents/jardin.md`:
+
+```python
+from pathlib import Path
+from src.document_loader import load_document
+
+document = load_document(Path("documents"), Path("jardin.md"))
+print(document["source"], document["text"])
+```
+
 Run the test suite:
 
 ```bash
