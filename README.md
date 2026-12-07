@@ -37,6 +37,17 @@ document = load_document(Path("documents"), Path("jardin.md"))
 print(document["source"], document["text"])
 ```
 
+To recursively load all Markdown files from a directory:
+
+```python
+from pathlib import Path
+from src.document_loader import load_documents
+
+documents = load_documents(Path("documents"))
+for document in documents:
+    print(document["source"])
+```
+
 Run the test suite:
 
 ```bash

@@ -40,7 +40,7 @@ The main objective is to understand and implement the fundamental components of 
 ## 5. Development Roadmap
 
 - [x] Project initialization
-- [ ] Document loading (single-file reader implemented, directory loading pending)
+- [x] Document loading
 - [ ] Text chunking
 - [ ] Embedding generation
 - [ ] Vector storage
