@@ -17,6 +17,13 @@ Read `SPEC.md` before making architectural or functional changes.
 - Do not implement entire features at once unless explicitly requested.
 - Allow the developer to understand and validate each step before continuing.
 
+## Post-Task Explanations
+
+- After every completed task, provide a concrete, teacher-style explanation of what was actually done.
+- Break down the changes step by step in plain, accessible language so the developer truly understands how things work under the hood.
+- Explain *what* was changed, *why* it was done that way, and *how* it fits into the rest of the project.
+- Use concrete examples, analogies, or short walkthroughs when helpful instead of just listing modified files.
+
 ## Development Principles
 
 - Keep the architecture simple and modular.
@@ -93,3 +100,4 @@ A task is complete when:
 - Security implications have been reviewed.
 - Documentation is up to date.
 - No unnecessary complexity has been introduced.
+- A clear, concrete, teacher-style explanation of what was done has been provided.
